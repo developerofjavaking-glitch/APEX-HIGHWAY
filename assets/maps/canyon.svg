@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="72" viewBox="0 0 120 72" fill="none">
+  <defs>
+    <clipPath id="clip-canyon"><rect width="120" height="72" rx="10"/></clipPath>
+    <pattern id="curb-canyon" width="4" height="16" patternUnits="userSpaceOnUse">
+      <rect width="4" height="8" fill="#e04034"/>
+      <rect y="8" width="4" height="8" fill="#f4f4f6"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 16" dur="0.45s" repeatCount="indefinite"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#clip-canyon)">
+    <rect width="120" height="72" fill="#deb27a"/>
+    <polygon points="6,18 22,10 30,28 12,38" fill="#94603e"/>
+    <circle cx="104" cy="24" r="9" fill="#40914c"/>
+    <circle cx="18" cy="56" r="7" fill="#40914c"/>
+    <rect x="28" width="64" height="72" fill="#bd8c56"/>
+    <rect x="34" width="52" height="72" fill="#2c303a"/>
+    <rect x="31" width="3" height="72" fill="url(#curb-canyon)"/>
+    <rect x="86" width="3" height="72" fill="url(#curb-canyon)"/>
+    <rect x="58" width="1.5" height="72" fill="#facc15"/>
+    <rect x="60.5" width="1.5" height="72" fill="#facc15"/>
+    <line x1="47" y1="-16" x2="47" y2="88" stroke="#f8fafc" stroke-opacity="0.8" stroke-width="1.5" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.45s" repeatCount="indefinite"/>
+    </line>
+    <line x1="73" y1="-16" x2="73" y2="88" stroke="#f8fafc" stroke-opacity="0.8" stroke-width="1.5" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.45s" repeatCount="indefinite"/>
+    </line>
+    <!-- Mini supercar -->
+    <g transform="translate(66, 45)">
+      <rect x="-5" y="-9" width="10" height="18" rx="3" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+      <rect x="-3.2" y="-4" width="6.4" height="6" rx="1.5" fill="#0f172a"/>
+      <animateTransform attributeName="transform" type="translate" values="66,46;54,44;66,46" dur="2.2s" repeatCount="indefinite"/>
+    </g>
+    <rect x="0.75" y="0.75" width="118.5" height="70.5" rx="9.25" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+  </g>
+</svg>

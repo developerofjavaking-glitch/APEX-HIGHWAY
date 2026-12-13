@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="72" viewBox="0 0 120 72" fill="none">
+  <defs>
+    <clipPath id="clip-sakura"><rect width="120" height="72" rx="10"/></clipPath>
+    <pattern id="curb-sakura" width="4" height="16" patternUnits="userSpaceOnUse">
+      <rect width="4" height="8" fill="#f472b6"/>
+      <rect y="8" width="4" height="8" fill="#fdf2f8"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 16" dur="0.45s" repeatCount="indefinite"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#clip-sakura)">
+    <rect width="120" height="72" fill="#406a4e"/>
+    <circle cx="16" cy="22" r="11" fill="#f9a8d4"/><circle cx="13" cy="19" r="5" fill="#fdf2f8" opacity="0.7"/>
+    <circle cx="104" cy="46" r="10" fill="#f9a8d4"/><circle cx="101" cy="43" r="4" fill="#fdf2f8" opacity="0.7"/>
+    <circle cx="52" cy="-4" r="2.5" fill="#fbcfe8"><animate attributeName="cy" values="-4;78" dur="1.5s" repeatCount="indefinite"/><animate attributeName="cx" values="48;68" dur="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="72" cy="-10" r="2" fill="#f472b6"><animate attributeName="cy" values="-10;78" dur="1.9s" repeatCount="indefinite"/></circle>
+    <rect x="28" width="64" height="72" fill="#92888e"/>
+    <rect x="34" width="52" height="72" fill="#2a2c38"/>
+    <rect x="31" width="3" height="72" fill="url(#curb-sakura)"/>
+    <rect x="86" width="3" height="72" fill="url(#curb-sakura)"/>
+    <rect x="58" width="1.5" height="72" fill="#facc15"/>
+    <rect x="60.5" width="1.5" height="72" fill="#facc15"/>
+    <line x1="47" y1="-16" x2="47" y2="88" stroke="#f8fafc" stroke-opacity="0.8" stroke-width="1.5" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.45s" repeatCount="indefinite"/>
+    </line>
+    <line x1="73" y1="-16" x2="73" y2="88" stroke="#f8fafc" stroke-opacity="0.8" stroke-width="1.5" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.45s" repeatCount="indefinite"/>
+    </line>
+    <!-- Mini supercar -->
+    <g transform="translate(66, 45)">
+      <rect x="-5" y="-9" width="10" height="18" rx="3" fill="#f472b6" stroke="#0f172a" stroke-width="1"/>
+      <rect x="-3.2" y="-4" width="6.4" height="6" rx="1.5" fill="#0f172a"/>
+      <animateTransform attributeName="transform" type="translate" values="66,46;54,44;66,46" dur="2.2s" repeatCount="indefinite"/>
+    </g>
+    <rect x="0.75" y="0.75" width="118.5" height="70.5" rx="9.25" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+  </g>
+</svg>

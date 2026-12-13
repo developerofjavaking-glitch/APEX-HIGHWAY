@@ -1,0 +1,347 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" fill="none">
+  <rect width="880" height="352" rx="16" fill="#090d16"/>
+  <text x="20" y="30" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="900" font-style="italic" letter-spacing="1" fill="#ffffff">
+    8 DYNAMIC HIGHWAY MAPS
+  </text>
+  <text x="860" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#fbbf24">
+    Pick any route in Lobby · Cycles every 500 m
+  </text>
+  
+  <g transform="translate(19, 54)">
+    <defs>
+      <clipPath id="pclip-canyon"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-canyon" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#e04034"/>
+        <rect y="9" width="5" height="9" fill="#f4f4f6"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-canyon)">
+      <rect width="200" height="134" fill="#deb27a"/>
+      <polygon points="6,18 22,10 30,28 12,38" fill="#94603e"/>
+    <circle cx="184" cy="24" r="9" fill="#40914c"/>
+    <circle cx="18" cy="72" r="7" fill="#40914c"/>
+      <rect x="48" width="104" height="90" fill="#bd8c56"/>
+      <rect x="58" width="84" height="90" fill="#2c303a"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-canyon)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-canyon)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.14"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#f59e0b" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="1.9s" repeatCount="indefinite"/>
+      </g>
+      
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#f59e0b"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Sunburst Canyon</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 1 · Mesas & Warm Asphalt</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(233, 54)">
+    <defs>
+      <clipPath id="pclip-coast"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-coast" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#38bdf8"/>
+        <rect y="9" width="5" height="9" fill="#f1f5f9"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-coast)">
+      <rect width="200" height="134" fill="#127294"/>
+      <path d="M6 22 Q16 14 26 22" stroke="#bae6fd" stroke-width="2" fill="none" opacity="0.65"><animateTransform attributeName="transform" type="translate" values="0,0;0,14;0,0" dur="2s" repeatCount="indefinite"/></path>
+    <path d="M172 44 Q182 36 192 44" stroke="#bae6fd" stroke-width="2" fill="none" opacity="0.65"><animateTransform attributeName="transform" type="translate" values="0,0;0,12;0,0" dur="1.7s" repeatCount="indefinite"/></path>
+      <rect x="48" width="104" height="90" fill="#8290a2"/>
+      <rect x="58" width="84" height="90" fill="#323844"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-coast)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-coast)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.14"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#38bdf8" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="2.2s" repeatCount="indefinite"/>
+      </g>
+      
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#38bdf8"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Pacific Bridge</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 2 · Ocean Causeway</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(447, 54)">
+    <defs>
+      <clipPath id="pclip-alpine"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-alpine" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#ef4444"/>
+        <rect y="9" width="5" height="9" fill="#f8fafc"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-alpine)">
+      <rect width="200" height="134" fill="#386c44"/>
+      <circle cx="16" cy="24" r="11" fill="#1c5c36"/><circle cx="13" cy="21" r="5" fill="#6ee7b7" opacity="0.3"/>
+    <circle cx="184" cy="48" r="10" fill="#1c5c36"/><circle cx="182" cy="45" r="4" fill="#6ee7b7" opacity="0.3"/>
+      <rect x="48" width="104" height="90" fill="#7a766a"/>
+      <rect x="58" width="84" height="90" fill="#2a2e36"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-alpine)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-alpine)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.14"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#10b981" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="2.5s" repeatCount="indefinite"/>
+      </g>
+      
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#10b981"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Alpine Pass</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 3 · Evergreen Mountain Road</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(661, 54)">
+    <defs>
+      <clipPath id="pclip-metro"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-metro" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#f59e0b"/>
+        <rect y="9" width="5" height="9" fill="#38bdf8"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-metro)">
+      <rect width="200" height="134" fill="#111726"/>
+      <rect x="6" y="14" width="18" height="24" fill="#090d18" stroke="#facc15" stroke-opacity="0.45"/>
+    <rect x="176" y="32" width="18" height="26" fill="#090d18" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="64" cy="26" r="11" fill="#ffd778" opacity="0.28"><animate attributeName="opacity" values="0.18;0.4;0.18" dur="1.6s" repeatCount="indefinite"/></circle>
+      <rect x="48" width="104" height="90" fill="#262e42"/>
+      <rect x="58" width="84" height="90" fill="#1c202c"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-metro)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-metro)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.42"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#facc15" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="1.9s" repeatCount="indefinite"/>
+      </g>
+      
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#facc15"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Midnight Metro</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 4 · Night City Expressway</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(19, 204)">
+    <defs>
+      <clipPath id="pclip-sakura"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-sakura" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#f472b6"/>
+        <rect y="9" width="5" height="9" fill="#fdf2f8"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-sakura)">
+      <rect width="200" height="134" fill="#406a4e"/>
+      <circle cx="16" cy="22" r="11" fill="#f9a8d4"/><circle cx="13" cy="19" r="5" fill="#fdf2f8" opacity="0.7"/>
+    <circle cx="184" cy="46" r="10" fill="#f9a8d4"/><circle cx="181" cy="43" r="4" fill="#fdf2f8" opacity="0.7"/>
+    <circle cx="76" cy="-4" r="2.5" fill="#fbcfe8"><animate attributeName="cy" values="-4;94" dur="1.5s" repeatCount="indefinite"/><animate attributeName="cx" values="72;92" dur="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="128" cy="-10" r="2" fill="#f472b6"><animate attributeName="cy" values="-10;94" dur="1.9s" repeatCount="indefinite"/></circle>
+      <rect x="48" width="104" height="90" fill="#92888e"/>
+      <rect x="58" width="84" height="90" fill="#2a2c38"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-sakura)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-sakura)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.14"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#f472b6" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="2.2s" repeatCount="indefinite"/>
+      </g>
+      <rect x="158" y="7" width="35" height="14" rx="4" fill="#f43f5e"/><text x="175.5" y="17" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff">NEW</text>
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#f472b6"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Sakura Express</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 5 · NEW · Blossoms & Lanterns</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(233, 204)">
+    <defs>
+      <clipPath id="pclip-volcano"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-volcano" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#f97316"/>
+        <rect y="9" width="5" height="9" fill="#332d34"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-volcano)">
+      <rect width="200" height="134" fill="#261416"/>
+      <ellipse cx="16" cy="28" rx="11" ry="6" fill="#fb923c" opacity="0.85"><animate attributeName="opacity" values="0.45;0.95;0.45" dur="1.4s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="16" cy="28" rx="5" ry="2.5" fill="#fef08a"/>
+    <polygon points="176,42 186,28 195,46 182,54" fill="#483a3c"/>
+    <circle cx="182" cy="18" r="2" fill="#fb923c"><animate attributeName="cy" values="36;8" dur="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.2s" repeatCount="indefinite"/></circle>
+      <rect x="48" width="104" height="90" fill="#443436"/>
+      <rect x="58" width="84" height="90" fill="#1e1c22"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-volcano)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-volcano)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.42"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#fb923c" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="2.5s" repeatCount="indefinite"/>
+      </g>
+      <rect x="158" y="7" width="35" height="14" rx="4" fill="#f43f5e"/><text x="175.5" y="17" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff">NEW</text>
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#fb923c"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Volcanic Ridge</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 6 · NEW · Basalt & Molten Magma</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(447, 204)">
+    <defs>
+      <clipPath id="pclip-arctic"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-arctic" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#38bdf8"/>
+        <rect y="9" width="5" height="9" fill="#f8fafc"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-arctic)">
+      <rect width="200" height="134" fill="#cce0f0"/>
+      <polygon points="16,12 27,26 21,40 8,37 5,22" fill="#94c2e0"/><polygon points="16,12 20,24 12,30 5,22" fill="#f8fafc" opacity="0.75"/>
+    <circle cx="184" cy="48" r="9" fill="#2a6c72"/><circle cx="182" cy="45" r="4.5" fill="#f8fafc" opacity="0.8"/>
+    <circle cx="80" cy="-4" r="2" fill="#ffffff" opacity="0.85"><animate attributeName="cy" values="-4;94" dur="1.6s" repeatCount="indefinite"/></circle>
+      <rect x="48" width="104" height="90" fill="#94aac2"/>
+      <rect x="58" width="84" height="90" fill="#2e384a"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-arctic)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-arctic)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.14"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="1.9s" repeatCount="indefinite"/>
+      </g>
+      <rect x="158" y="7" width="35" height="14" rx="4" fill="#f43f5e"/><text x="175.5" y="17" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff">NEW</text>
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#7dd3fc"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Arctic Tundra</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 7 · NEW · Glacier Snow & Ice</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(661, 204)">
+    <defs>
+      <clipPath id="pclip-neon"><rect width="200" height="134" rx="12"/></clipPath>
+      <pattern id="pcurb-neon" width="5" height="18" patternUnits="userSpaceOnUse">
+        <rect width="5" height="9" fill="#22d3ee"/>
+        <rect y="9" width="5" height="9" fill="#ec4899"/>
+        <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 18" dur="0.48s" repeatCount="indefinite"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#pclip-neon)">
+      <rect width="200" height="134" fill="#120a2a"/>
+      <g stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1"><line x1="0" y1="22" x2="200" y2="22"/><line x1="0" y1="48" x2="200" y2="48"/><line x1="16" y1="0" x2="16" y2="88"/><line x1="184" y1="0" x2="184" y2="88"/></g>
+    <rect x="7" y="16" width="16" height="24" fill="#0e0822" stroke="#22d3ee" stroke-width="1.3"/><rect x="10" y="23" width="10" height="3" fill="#ec4899"><animate attributeName="opacity" values="1;0.35;1" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="177" y="34" width="16" height="24" fill="#0e0822" stroke="#ec4899" stroke-width="1.3"/><rect x="180" y="42" width="10" height="3" fill="#22d3ee"/>
+      <rect x="48" width="104" height="90" fill="#321a5c"/>
+      <rect x="58" width="84" height="90" fill="#181236"/>
+      <rect x="54" width="4" height="90" fill="url(#pcurb-neon)"/>
+      <rect x="142" width="4" height="90" fill="url(#pcurb-neon)"/>
+      <rect x="98" width="1.6" height="90" fill="#facc15"/>
+      <rect x="100.4" width="1.6" height="90" fill="#facc15"/>
+      <line x1="79" y1="-18" x2="79" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <line x1="121" y1="-18" x2="121" y2="108" stroke="#f8fafc" stroke-opacity="0.82" stroke-width="1.8" stroke-dasharray="10 10">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.48s" repeatCount="indefinite"/>
+      </line>
+      <!-- Mini animated hypercar -->
+      <g transform="translate(110, 56)">
+        <polygon points="-5,-8 0,-26 5,-8" fill="#fef3c7" opacity="0.42"/>
+        <rect x="-6.5" y="-11" width="13" height="22" rx="4" fill="#22d3ee" stroke="#0f172a" stroke-width="1.2"/>
+        <rect x="-4" y="-5" width="8" height="7" rx="1.8" fill="#0f172a"/>
+        <animateTransform attributeName="transform" type="translate" values="111,57;89,55;111,57" dur="2.2s" repeatCount="indefinite"/>
+      </g>
+      <rect x="158" y="7" width="35" height="14" rx="4" fill="#f43f5e"/><text x="175.5" y="17" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff">NEW</text>
+      <!-- Bottom info bar -->
+      <rect y="88" width="200" height="46" fill="#0b1120" fill-opacity="0.95"/>
+      <circle cx="14" cy="104" r="4" fill="#22d3ee"/>
+      <text x="23" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff">Neon Synthway</text>
+      <text x="10" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">Route 8 · NEW · Cyber Grid & Towers</text>
+    </g>
+    <rect x="0.75" y="0.75" width="198.5" height="132.5" rx="11.25" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <rect x="1" y="1" width="878" height="350" rx="15" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+</svg>
